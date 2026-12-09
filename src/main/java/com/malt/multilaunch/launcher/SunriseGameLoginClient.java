@@ -20,7 +20,7 @@ public class SunriseGameLoginClient implements GameLoginClient<SunriseApiRespons
                                 "POST",
                                 getLoginApiUri().toString(),
                                 "-H",
-                                "User-Agent: Java-http-client/25.0.5"),
+                                "User-Agent: ultilaunch"),
                         mangleArgs(username, password, additionalArgs))
                 .toList();
 
