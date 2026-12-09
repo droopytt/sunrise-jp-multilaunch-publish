@@ -14,15 +14,15 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <argLine>--enable-native-access=ALL-UNNAMED</argLine>
 
-        <airline.version>3.2.0</airline.version>
-        <assertj-core.version>3.23.1</assertj-core.version>
-        <commons-lang3.version>3.19.0</commons-lang3.version>
-        <jackson.version>2.20.0</jackson.version>
-        <jna.version>5.18.1</jna.version>
+        <airline.version>3.3.0</airline.version>
+        <assertj-core.version>3.27.7</assertj-core.version>
+        <commons-lang3.version>3.22.0</commons-lang3.version>
+        <jackson.version>2.23.0</jackson.version>
+        <jna.version>5.19.1</jna.version>
         <jnativehook.version>2.0.2</jnativehook.version>
-        <junit-jupiter.version>5.9.0</junit-jupiter.version>
-        <logback.version>1.5.13</logback.version>
-        <mockito.version>4.8.0</mockito.version>
+        <junit-jupiter.version>5.14.5</junit-jupiter.version>
+        <logback.version>1.6.8</logback.version>
+        <mockito.version>5.25.0</mockito.version>
         <guice.version>7.0.0</guice.version>
     </properties>
 
